@@ -432,7 +432,7 @@ def main():
                 continue
 
             total_matched += 1
-            preview = post["text"][:700]
+            preview = post["text"] #NL edit, original: preview = post["text"][:700]
             msg = (
                 f"💼 Вакансия в @{channel}\n"
                 f"🔎 {why}\n\n"

@@ -1,24 +1,18 @@
 {
   "channels": [
     "mskeventjob",
-    "gamedevjob",
-    "spbeventjobtalk",
-    "spbeventjob",
-    "DevZoneJunior",
-    "rabota_v_gamedeve",
+    "spbeventjobtalk", "spbeventjob",
+    "gamedevjob", "DevZoneGD", "DevZoneJunior", "rabota_v_gamedeve", "forgamedev", "Gamedevjobs",
     "rueventjob",
-    "smena_board",
     "talentedpeoples",
     "dddwork",
     "eventicawork",
-    "cinema_works",
+    "cinema_works", "smena_board",
     "podcastjob",
-    "forgamedev",
     "cinemaworksfree",
     "video_sound_job",
-    "jobsound",
-    "sound_jobs",
-    "Gamedevjobs"
+    "jobsound", "sound_jobs"
+    "rabota_v_minske1", "WorkkMinsk", "work_vacancies_rb", "rabota_v_minske77", "WorkkMinsk", "rabota_by_fresh"
   ],
   "keywords": [
     "sound", "звук", "звука", "звуку",

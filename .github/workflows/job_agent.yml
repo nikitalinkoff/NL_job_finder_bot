@@ -3,9 +3,7 @@ name: Job Agent
 on:
   schedule:
     # Время указано в UTC. Новосибирск = UTC+7.
-    - cron: "0 5 * * *"   # 12:00 НСК
-    - cron: "0 10 * * *"  # 17:00 НСК
-    - cron: "0 12 * * *"  # 19:00 НСК
+    - cron: "*/15 * * * *"
   workflow_dispatch: {}  # кнопка ручного запуска во вкладке Actions
 
 permissions:
